@@ -103,11 +103,7 @@ import (
 )
 
 func main() {
-	exclaim := func(s string) string {
-		return s + "!"
-	}
-
-	pipeline := langcli.New(
+   pipeline := langcli.New(
 		langcli.StripHTML(),
 		langcli.RemoveDiacritics(),
 		langcli.NormalizeApostrophes(),
@@ -121,7 +117,6 @@ func main() {
 		langcli.NumbersEN(),
 		langcli.StripPunctuation('-'),
 		langcli.CollapseSpaces(),
-		exclaim,
 	)
 
 	fmt.Println(pipeline.Normalize("<p>e.g. cakes & teas.</p>"))
