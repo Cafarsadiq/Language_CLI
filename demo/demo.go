@@ -25,7 +25,6 @@ func main() {
 	)
 	fmt.Println(custom.Normalize("e.g. cakes & teas"))
 
-	// 2. Использование готового пресета
 	en := lingua.DefaultENG()
 	fmt.Println(en.Normalize("It’s 1st place & $25.50 at 15:30!"))
 }
