@@ -3,11 +3,11 @@ package main
 import (
 	"fmt"
 
-	"github.com/Cafarsadiq/Language_CLI"
+	lingua "github.com/Cafarsadiq/Language_CLI"
 )
 
 func main() {
-	// 1. Сборка кастомного пайплайна
+	
 	custom := lingua.New(
 		lingua.StripHTML(),
 		lingua.RemoveDiacritics(),
