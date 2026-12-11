@@ -39,13 +39,13 @@ import (
 
 func main() {
 	// English normalization
-	en := Language_CLI.DefaultENG()
+	en := langcli.DefaultENG()
 	rawEN := "<p>It’s 1st place & $25.50 at 15:30 — 50% off, etc.!</p>"
 	fmt.Println(en.Normalize(rawEN))
 	// Output: it is first place and twenty five dollars fifty cents at fifteen thirty fifty percent off et cetera
 
 	// Uzbek normalization
-	uz := Language_CLI.DefaultUZ()
+	uz := langcli.DefaultUZ()
 	rawUZ := "Oʻzbekiston, G‘oya!"
 	fmt.Println(uz.Normalize(rawUZ))
 	// Output: o'zbekiston g'oya
